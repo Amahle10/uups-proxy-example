@@ -12,4 +12,11 @@ module.exports = {
       },
     },
   },
+  networks: {
+  sepolia: {
+  // url: 'https://eth-sepolia.g.alchemy.com/v2/REPLACE_WITH_YOUR_API_KEY',
+    url : 'https://eth-sepolia.g.alchemy.com/v2/5FSQaCxoYPC7KWDWtV6ma',
+    accounts: [process.env.PRIVATE_KEY],
+    },
+  }
 };
